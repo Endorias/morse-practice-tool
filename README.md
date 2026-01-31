@@ -1,4 +1,4 @@
-# Morse Visualizer
+# Morse Practice Tool
 
 A small Tkinter app that listens for Morse keying from the keyboard (or mouse) and an audio tone, decodes it, and shows timing bars plus the decoded text in real time.
 
